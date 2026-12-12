@@ -108,6 +108,15 @@
   html {
     @apply font-body;
   }
+  address, i {
+    font-style: normal;
+  }
+  b {
+    font-weight: 700;
+  }
+  strong {
+    font-weight: 800;
+  }
 }
 
 @layer components {

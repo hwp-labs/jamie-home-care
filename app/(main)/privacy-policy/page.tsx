@@ -3,8 +3,9 @@ import { APP } from "@/constants/APP";
 import { PATH } from "@/constants/PATH";
 import { CallToAction } from "@/components/organisms/call-to-action";
 import { Jumbotron } from "@/components/organisms/jumbotron";
-import { Content, TableOfContents } from "@/components/molecules/privacy-policy";
 import { momentUtils } from "@/utils/moment-utils";
+// 
+import { Container, Content, TableOfContents } from "@/components/molecules/privacy-policy";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -19,11 +20,13 @@ export default function PrivacyPolicyPage() {
         title="Privacy Policy"
         description={`Last updated: ${momentUtils.longDate(APP.startDate)}`}
       />
-      <div className="mx-auto grid max-w-7xl gap-12 bg-white px-6 py-16 lg:grid-cols-4">
-        <TableOfContents />
-        <Content />
+      <div className="bg-white">
+        <Container>
+          <TableOfContents />
+          <Content />
+        </Container>
+        <CallToAction />
       </div>
-      <CallToAction />
     </>
   );
 }

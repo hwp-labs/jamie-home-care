@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { Jumbotron } from "@/components/organisms/jumbotron";
-import { FAQ_JSON_LD, Faqs } from "@/components/molecules/faqs";
 import { CallToAction } from "@/components/organisms/call-to-action";
 import { PATH } from "@/constants/PATH";
+// 
+import { FAQ_JSON_LD, Faqs } from "@/components/molecules/faqs";
 
 export const metadata: Metadata = {
   title: "FAQs",

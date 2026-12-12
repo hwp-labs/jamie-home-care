@@ -1,31 +1,44 @@
-import { MailIcon, MapPinIcon, PhoneIcon } from "lucide-react";
+"use client";
+
+import { useMemo } from "react";
+import { type LucideIcon, MailIcon, MapPinIcon, PhoneIcon } from "lucide-react";
 import { APP, APP_DIRECTIONS_URL } from "@/constants/APP";
 
-export const GetInTouch = () => {
+interface Props {
+  hideAddress?: boolean;
+}
+
+type Data = {
+  label: string;
+  value: string;
+  href: string;
+  Icon: LucideIcon;
+};
+
+export const GetInTouch = ({ hideAddress }: Props) => {
+  const data = useMemo(() => {
+    const items: Data[] = [
+      { label: "Phone", value: APP.tel, href: APP.telHref, Icon: PhoneIcon },
+      { label: "Email", value: APP.emailInfo, href: `mailto:${APP.emailInfo}`, Icon: MailIcon },
+    ];
+
+    if (!hideAddress) {
+      items.push({
+        label: "Address",
+        value: APP.address,
+        href: APP_DIRECTIONS_URL,
+        Icon: MapPinIcon,
+      });
+    }
+
+    return items;
+  }, [hideAddress]);
+
   return (
     <div className="lg:col-span-2">
       <h2 className="text-brand-dark text-3xl font-bold">Get in touch</h2>
       <ul className="mt-8 space-y-4">
-        {[
-          {
-            label: "Phone",
-            value: APP.tel,
-            href: APP.telHref,
-            Icon: PhoneIcon,
-          },
-          {
-            label: "Email",
-            value: APP.emailInfo,
-            href: `mailto:${APP.emailInfo}`,
-            Icon: MailIcon,
-          },
-          {
-            label: "Address",
-            value: APP.address,
-            href: APP_DIRECTIONS_URL,
-            Icon: MapPinIcon,
-          },
-        ].map(({ Icon, href, ...item }) => (
+        {data.map(({ Icon, href, ...item }) => (
           <li
             key={item.label}
             className="flex items-start gap-4 rounded-2xl bg-white p-5 ring-1 ring-black/5"

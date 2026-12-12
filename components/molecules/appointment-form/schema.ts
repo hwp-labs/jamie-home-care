@@ -69,13 +69,11 @@ export const mockBookedForOptions = [
 ];
 
 export const mockBookedServiceOptions = [
-  { label: "Personal Care", value: "1" },
-  { label: "Companionship", value: "2" },
-  { label: "Meal Preparation", value: "3" },
-  { label: "Medication Reminders", value: "4" },
-  { label: "Health Monitoring", value: "5" },
-  { label: "Overnight Care", value: "6" },
-  { label: "Disability Support", value: "7" },
-  { label: "Care Planning", value: "8" },
-  { label: "Other", value: "9" },
+  { label: "Dementia Care", value: "6" },
+  { label: "Disability Support", value: "3" },
+  { label: "Meal Preparation", value: "1" },
+  { label: "Overnight Care", value: "2" },
+  { label: "Post Hospital Discharge Care", value: "5" },
+  { label: "Senior Support", value: "4" },
+  { label: "Other", value: "99" },
 ];

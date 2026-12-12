@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Jumbotron } from "@/components/organisms/jumbotron";
-import { AboutHero } from "@/components/molecules/hero";
+import { HeroAboutUs } from "@/components/molecules/hero-about-us";
 import { OurMission } from "@/components/molecules/our-mission";
 import { AboutWhyUs } from "@/components/molecules/about-why-us";
 import { CoreValues } from "@/components/molecules/core-values";
@@ -17,7 +17,7 @@ export default function AboutPage() {
   return (
     <>
       <Jumbotron current="About Us" title={APP.name} description={APP.title} />
-      <AboutHero />
+      <HeroAboutUs />
       <OurMission />
       <AboutWhyUs />
       <CoreValues />

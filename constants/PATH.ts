@@ -4,6 +4,7 @@ export const PATH = {
   about: "/about",
   services: "/services",
   careers: "/careers",
+  jobDetails: "/careers/job-details",
   faqs: "/faqs",
   contactUs: "/contact-us",
   bookAppointment: "/book-appointment",

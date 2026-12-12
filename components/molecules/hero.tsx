@@ -3,8 +3,10 @@ import Image from "next/image";
 import { ArrowRightIcon } from "lucide-react";
 import { APP } from "@/constants/APP";
 import { PATH } from "@/constants/PATH";
+// 
+import { VideoWidget } from "../widgets/video-widget";
 
-export function HomeHero() {
+export function Hero() {
   return (
     <section className="from-brand-soft to-cream bg-gradient-to-b">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-16 lg:grid-cols-2 lg:py-24">
@@ -33,50 +35,22 @@ export function HomeHero() {
             </Link>
           </div>
         </div>
-        <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-xl">
-          <Image
-            src="/images/banner-1.jpeg"
-            alt="A caregiver sharing a warm moment with a senior"
-            fill
-            priority
-            loading="eager"
-            sizes="(min-width: 1024px) 50vw, 100vw"
-            className="object-cover object-right"
-          />
-        </div>
+        <VideoWidget />
       </div>
     </section>
   );
 }
 
-export function AboutHero() {
-  return (
-    <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-16 lg:grid-cols-2">
-      <div className="bg-brand-soft relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-lg">
-        <Image
-          src="/images/banner-3.jpg"
-          alt="Caregiver and senior sharing a conversation"
-          fill
-          priority
-          sizes="(min-width: 1024px) 50vw, 100vw"
-          className="object-cover"
-        />
-      </div>
-      <div>
-        <p className="text-muted_ mt-6 text-2xl leading-[40px]">
-          At {APP.name}, we believe that aging and receiving daily support should never mean giving
-          up independence, comfort, or dignity. Based in the heart of the
-          Kitchener-Waterloo-Cambridge (KWC) region, we provide compassionate, individualized home
-          care services designed to support seniors and individuals with disabilities right where
-          they feel safest: in the comfort of their own homes.
-        </p>
-        <Link
-          href={PATH.contactUs}
-          className="bg-brand hover:bg-brand-dark mt-8 inline-flex items-center rounded-full px-8 py-4 font-semibold text-white transition"
-        >
-          Contact Us
-        </Link>
-      </div>
-    </section>
-  );
-}
+const renderHeroImage = (
+  <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-xl">
+    <Image
+      src="/images/banner-1.jpeg"
+      alt=""
+      fill
+      priority
+      loading="eager"
+      sizes="(min-width: 1024px) 50vw, 100vw"
+      className="object-cover object-right"
+    />
+  </div>
+);

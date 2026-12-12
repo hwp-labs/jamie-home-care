@@ -3,7 +3,7 @@ import Image from "next/image";
 import { ArrowRightIcon, CheckCircle2Icon } from "lucide-react";
 import { PATH } from "@/constants/PATH";
 
-export const WhyUs = () => {
+export const CompassionFirst = () => {
   return (
     <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-16 lg:grid-cols-2">
       <div className="bg-brand-soft aspect-square_ relative h-[480px] overflow-hidden rounded-3xl shadow-lg">

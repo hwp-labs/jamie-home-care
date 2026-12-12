@@ -3,7 +3,7 @@ import { GetInTouch } from "../organisms/get-in-touch";
 export const WhatHappensNext = () => {
   return (
     <div className="space-y-8 lg:col-span-2">
-      <GetInTouch />
+      <GetInTouch hideAddress/>
       <div className="">
         <h2 className="text-brand-dark text-3xl font-bold">What happens next</h2>
         <ol className="mt-8 space-y-6">

@@ -24,7 +24,7 @@ export function Faqs() {
               {group.items.map((item, j) => (
                 <details
                   key={j}
-                  className="group open:ring-brand rounded-2xl bg-white ring-1 ring-black/5 transition"
+                  className="group ring-brand/40 rounded-2xl bg-white ring-1 open:ring-black/10 transition"
                 >
                   <summary className="focus-visible:outline-brand flex cursor-pointer list-none items-center justify-between gap-4 p-6 text-lg font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden">
                     {item.question}

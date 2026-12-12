@@ -35,7 +35,3 @@ export const APP = {
   startDate: "2026-08-20",
   launchDate: "2026-10-05",
 } as const;
-
-export const COPY = {
-  weProvide: "We provide support for seniors and individuals with disabilities",
-} as const;
