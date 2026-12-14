@@ -1,6 +1,6 @@
 export const APP_NAME = "Jamie Home Health Care";
 export const APP_DOMAIN = "jamiehomecare.ca";
-export const APP_ADDRESS = "152 Stamson Street. N2R OV2, Kitchener, Ontario, Canada.";
+export const APP_ADDRESS = "152 Stamson Street. N2R 0V2, Kitchener, Ontario, Canada.";
 export const APP_DIRECTIONS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(APP_ADDRESS)}`;
 
 export const APP = {
