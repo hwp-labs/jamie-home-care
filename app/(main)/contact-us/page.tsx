@@ -3,6 +3,7 @@ import { Jumbotron } from "@/components/organisms/jumbotron";
 import { GetInTouch } from "@/components/organisms/get-in-touch";
 import { ContactForm } from "@/components/molecules/contact-form";
 import { PATH } from "@/constants/PATH";
+import { MapWidget } from "@/components/widgets/map-widget";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -21,6 +22,7 @@ export default function ContactUsPage() {
         <GetInTouch />
         <ContactForm />
       </section>
+      <MapWidget/>
     </>
   );
 }
