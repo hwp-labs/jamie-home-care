@@ -1,4 +1,4 @@
-![alt text](./public/wordmark.png)
+![Icon](./public/icon.png)
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-007ACC.svg)
 ![React](https://img.shields.io/badge/React-19.x-61DAFB.svg)
@@ -35,19 +35,27 @@ pnpm run dev
 | 5     | CRM Portal Development                 |             |
 | 6     | Staff Training                         |             |
 | 7     | QA Testing & Maintenance               |             |
+| 8     | Google Business Setup                  |             |
 
-#### Modules
+#### CRM Modules
 
-| Entity      | Description                                   |
-| ----------- | --------------------------------------------- |
-| User        | Authentication, roles                         |
-| Service     | Service types, duration, pricing              |
-| Contact     | Contact form submissions                      |
-| Customer    | Client bio data and contact info              |
-| Appointment | Client, caregiver, service, date/time, status |
+| Entity       | Description                                   |
+| ------------ | --------------------------------------------- |
+| Users        | Admin authentication and authorization        |
+| Mailing List | Newsletter subscriptions                      |
+| Contacts     | Contact Us form submissions                   |
+| Appointments | Client, caregiver, service, date/time, status |
+| Customers    | Client bio data and contact info              |
+| Employees    | Care giver bio data and contact info          |
+
+<!-- | Service     | Service types, duration, pricing              | -->
+
+#### Upgrades
+
+- Booking System (Calendly)
+- Google Analytics
 
 ## Resources
 
 - [Website Template](https://preview.themeforest.net/item/seniar-senior-care-react-template/full_screen_preview/64280217)
 - [UI/Component Library](https://ui.shadcn.com/docs/installation/next)
-

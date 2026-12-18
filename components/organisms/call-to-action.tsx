@@ -6,7 +6,7 @@ export function CallToAction() {
   return (
     <section className="mx-auto max-w-7xl px-6 py-16">
       <div className="bg-brand-dark rounded-[2rem] px-8 py-14 text-center text-white sm:px-16">
-        <h2 className="text-3xl font-bold sm:text-4xl">Speak to care giver?</h2>
+        <h2 className="text-3xl font-bold sm:text-4xl">Book your appointment</h2>
         <p className="mx-auto mt-4 max-w-2xl text-white/80">
           Let's discuss the right care plan for you or your loved ones
         </p>
