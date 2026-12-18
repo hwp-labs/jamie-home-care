@@ -24,6 +24,7 @@ export const APP = {
   emailNoReply: `no-reply@${APP_DOMAIN}`,
   tel: "(382)-885-4216",
   telHref: "tel:+13828854216",
+  telWhatsApp: "https://wa.me/13828854216",
   address: APP_ADDRESS,
   workHours: "Monday to Friday, 9.00 - 17.00",
   socials: {

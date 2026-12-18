@@ -5,6 +5,7 @@ import { Copyright } from "./copyright";
 import { Newsletter } from "./newsletter";
 import { APP } from "@/constants/APP";
 import { MENU_FOOTER } from "@/constants/MENU";
+import { SocialLinks } from "./social-link";
 
 export function Footer() {
   return (
@@ -16,13 +17,13 @@ export function Footer() {
           <ul className="mt-5 space-y-2 text-white/90">
             <li className="flex items-center gap-2">
               <PhoneIcon className="size-4 min-w-4" />
-              <a href={APP.telHref} className="hover:underline">
+              <a href={APP.telHref} className="underline">
                 {APP.tel}
               </a>
             </li>
             <li className="flex items-center gap-2">
               <MailIcon className="size-4 min-w-4" />
-              <a href="mailto:info@jamiehomecare.ca" className="hover:underline">
+              <a href="mailto:info@jamiehomecare.ca" className="underline">
                 {APP.email}
               </a>
             </li>
@@ -42,7 +43,10 @@ export function Footer() {
             </ul>
           </div>
         </div>
-        <Newsletter />
+        <div className="grid space-y-4">
+          <Newsletter />
+          <SocialLinks />
+        </div>
       </div>
       <Copyright />
     </footer>
